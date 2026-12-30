@@ -1,4 +1,4 @@
-# PortfolioGenie-Portfolio-Generator
+# PortfolioGenie
 
 PortfolioGenie is a web app for building a personal portfolio website and an ATS-friendly CV in one place. You fill in your profile, skills, projects and contacts in a step-by-step builder. You can import projects from your GitHub account or an existing CV, and AI can polish your text. Then you pick a template and download a finished site you can host anywhere.
 
